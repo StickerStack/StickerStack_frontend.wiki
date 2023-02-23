@@ -20,7 +20,7 @@
 Весь интерфейс разбит на отдельные React-компоненты, которые хранятся в папке Components. У каждого компонента имеется своя папка, в ней дочерние файлы - сам компонент, стили к нему.
 
 
-<details>  <summary> <h3>Структура React Components и Redux</h3> </summary>
+<details>  <summary> <span>Структура React Components и Redux</span> </summary>
 <p align="left"><kbd> <img width="425" height="auto" align="center" src="https://user-images.githubusercontent.com/58334160/220868916-419c3429-b5d6-4888-a7bc-9afe0d91055b.png" alt="Альт"> </kbd></p>
 </details>
 
