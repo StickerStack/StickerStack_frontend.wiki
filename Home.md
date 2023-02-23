@@ -19,30 +19,10 @@
 
 Весь интерфейс разбит на отдельные React-компоненты, которые хранятся в папке Components. У каждого компонента имеется своя папка, в ней дочерние файлы - сам компонент, стили к нему.
 
-```
-├── public/
-├── src/
-|    ├── components/                                   # React components
-|    |   ├── UserProfile/
-|    |   |   ├── UserProfile.tsx
-|    |   |   └── UserProfile.module.scss
-|    |   └── Card/
-|    |       ├── Card.tsx
-|    |       └── Card.module.scss
-|    |
-|    └── services/                                     # Redux
-|        ├── actions/
-|        |   ├── UserProfile.ts
-|        |   └── Card.ts
-|        |
-|        └── reducers/
-|            ├── UserProfile.ts
-|            ├── Card.ts
-|            └── index.ts
-|
-├── README.md
-└── LICENSE.md
-```
+
+<details>  <summary> <kbd>Структура React Components и Redux</kbd> </summary>
+<p align="left"><kbd> <img width="425" height="auto" align="center" src="https://user-images.githubusercontent.com/58334160/220868916-419c3429-b5d6-4888-a7bc-9afe0d91055b.png" alt="Альт"> </kbd></p>
+</details>
 
 Требования к именованию файлов:
 
