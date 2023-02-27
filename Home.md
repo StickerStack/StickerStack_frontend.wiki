@@ -39,7 +39,7 @@ https://www.conventionalcommits.org/ru/v1.0.0/
 
 ![Form desctop — копия (4)](https://user-images.githubusercontent.com/107041912/220110778-6318df50-9111-4d23-b2c7-42f612bb8252.png)
 
-_Шаблон именования веток_: feature/<здесь краткое описание содержимого>. Например, feature/authorization, feature/new-design.
+_Шаблон именования веток_: feature/<здесь краткое описание содержимого> или bug/<здесь краткое описание исправления>. Например, feature/authorization, feature/new-design, bug/form-styles.
 
 _Шаблон именования коммитов_: <разновидность изменений>: <краткое описание требуемых изменений>. Например, 'fix: rewrite error messages', 'feat: add validation to main form'.
 
