@@ -2,7 +2,9 @@
 
 ## Полезные ссылки
 
-Макет от дизайнера - https://www.figma.com/file/Z1qiU1QZYnQjvKMplUsRkj/PoC?node-id=0%3A1
+Прототип от дизайнера - https://www.figma.com/file/Z1qiU1QZYnQjvKMplUsRkj/PoC?node-id=0%3A1
+
+Лекции по React https://disk.yandex.ru/d/ZFT8Yt1dCJV6Xg
 
 ## Файловая структура
 
