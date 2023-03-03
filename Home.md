@@ -2,9 +2,9 @@
 
 ## Полезные ссылки
 
-Прототип от дизайнера - https://www.figma.com/file/Z1qiU1QZYnQjvKMplUsRkj/PoC?node-id=0%3A1
+Последняя версия демо проекта - https://sticker-stack-frontend.vercel.app/
 
-Лекции по React https://disk.yandex.ru/d/ZFT8Yt1dCJV6Xg
+Прототип от дизайнера - https://www.figma.com/file/Z1qiU1QZYnQjvKMplUsRkj/PoC?node-id=0%3A1
 
 ## Файловая структура
 
