@@ -68,33 +68,18 @@ _Шаблон именования коммитов_: <разновидност�
 
 ### Импорты 
 
-Первый блока сторонние библиотеки\фреймворки
+<strong>Первый блок</strong> сторонние библиотеки\фреймворки + Redux (слайсы)
 <br />
-Например:
+<strong>Второй блок</strong> наши компоненты
 <br />
-<code>import React from 'react';
-import { useFrom } from 'react-hook-form';
-</code>
-<hr />
-<br />
-Второй блок наши компоненты
-<br />
-Например:
-<br />
-<code>import { Header } from './components/Header';
-import { Footer } from './components/Footer';
-</code>
-<hr />
-<br />
-Третий блок стили(но стили всегда ниже всех), константы и любой другой импорт
-<br />
-Например:
-<br />
-<code>import { BASE_URL } from './constants.ts';
-import styles from './App.module.scss';
-</code>
-<hr />
+<strong>Третий блок</strong> стили(но стили всегда ниже всех), константы и любой другой импорт
 <br />
 
-Блоки импортов разделены одной пустой строкой.
+<strong>Пример</strong>
+<br />
+
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224693284-7637155e-30ba-4b12-b578-2b21c1e2926a.png"/>
+<br />
+
+<strong>Блоки импортов разделены одной пустой строкой.</strong>
 
