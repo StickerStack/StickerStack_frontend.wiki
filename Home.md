@@ -77,7 +77,6 @@ import { useFrom } from 'react-hook-form';
 <hr />
 <br />
 Второй блок наши компоненты
-
 Например:
 
 <code>import { Header } from './components/Header';
