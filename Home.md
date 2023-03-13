@@ -66,19 +66,33 @@ _Шаблон именования коммитов_: <разновидност�
 
 ## Кодстайл
 
-### imports 
+### Импорты 
 
 Первый блока сторонние библиотеки\фреймворки
-Например 
-import React from 'react';
+Например:
+
+<code>import React from 'react';
 import { useFrom } from 'react-hook-form';
-
+</code>
+<hr />
+<br />
 Второй блок наши компоненты
-import { Header } from './components/Header';
+
+Например:
+
+<code>import { Header } from './components/Header';
 import { Footer } from './components/Footer';
-
+</code>
+<hr />
+<br />
 Третий блок стили(но стили всегда ниже всех), константы и любой другой импорт
-import { BASE_URL } from './constants.ts';
-import styles from './App.module.scss';
+Например:
 
+<code>import { BASE_URL } from './constants.ts';
+import styles from './App.module.scss';
+</code>
+<hr />
+<br />
+
+Блоки импортов разделены одной пустой строкой.
 
