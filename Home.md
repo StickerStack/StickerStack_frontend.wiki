@@ -69,6 +69,7 @@ _Шаблон именования коммитов_: <разновидност�
 ### Импорты 
 
 Первый блока сторонние библиотеки\фреймворки
+<br />
 Например:
 
 <code>import React from 'react';
@@ -77,6 +78,7 @@ import { useFrom } from 'react-hook-form';
 <hr />
 <br />
 Второй блок наши компоненты
+<br />
 Например:
 
 <code>import { Header } from './components/Header';
@@ -85,6 +87,7 @@ import { Footer } from './components/Footer';
 <hr />
 <br />
 Третий блок стили(но стили всегда ниже всех), константы и любой другой импорт
+<br />
 Например:
 
 <code>import { BASE_URL } from './constants.ts';
