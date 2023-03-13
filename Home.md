@@ -113,3 +113,19 @@ _Шаблон именования коммитов_: <разновидност�
 <img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224696101-6f9feafb-bd21-45fd-8c48-86b2f392a1df.png"/>
 <br />
 <img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224696251-24666218-cf22-4350-baf8-769fd4720f99.png"/>
+<br />
+
+### Типы и интерфейсы
+
+Интрефейс пропсов храним в самом компоненте перед его объявлением. Название всегда IProps
+<br />
+<strong>Пример</strong>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224697658-2d5f1da6-b5ea-4424-9290-a6ec24704d32.png"/>
+<br />
+Интерфейсы других сущностей, если создается единоразово храним в том же компоненте, где использовали, если итерфейс будет использован несколько раз, создать отдельный файл в src/interface с название INameInterface.ts.
+<br />
+<strong>Пример</strong>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224698313-aff44100-1320-43cb-bf79-534621a7907a.png"/>
+<br />
