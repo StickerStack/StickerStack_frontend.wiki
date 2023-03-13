@@ -83,3 +83,17 @@ _Шаблон именования коммитов_: <разновидност�
 
 <strong>Блоки импортов разделены одной пустой строкой.</strong>
 
+### Экспорты
+
+Компонент экспотируем не defualt export, а просто export.
+<br />
+<strong>Пример</strong>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224694587-c991ff40-04c9-4c03-b76c-56993f9fc4ac.png"/>
+<br />
+Папка с компонентом содержит index.ts в котором экспортируется компонент, чтобы не дублировать в импорте название.
+<br />
+<strong>Пример</strong>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224695030-e1b246d8-b97e-4cda-8d84-ec4c9ab760dd.png"/>
+
