@@ -97,3 +97,19 @@ _Шаблон именования коммитов_: <разновидност�
 <br />
 <img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224695030-e1b246d8-b97e-4cda-8d84-ec4c9ab760dd.png"/>
 
+### Стили
+
+Файл стилей для каждого компонента храниться в папке с компонентом. 
+Нейминг: NameComponent.module.scss
+
+Импортируется в самом низу импортов.
+<br />
+<strong>Пример</strong>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224695756-4e1df6f1-75e8-4774-902d-b53fd2948d09.png"/>
+<br />
+<strong>Пример использования стилей</strong>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224696101-6f9feafb-bd21-45fd-8c48-86b2f392a1df.png"/>
+<br />
+<img width="425" height="auto" src="https://user-images.githubusercontent.com/58334160/224696251-24666218-cf22-4350-baf8-769fd4720f99.png"/>
