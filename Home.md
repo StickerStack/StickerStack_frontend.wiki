@@ -66,6 +66,19 @@ _Шаблон именования коммитов_: <разновидност�
 
 ## Кодстайл
 
-### Шаблон именования веток: 
-feature/<здесь краткое описание содержимого> или bug/<здесь краткое описание исправления>. Например, feature/authorization, feature/new-design, bug/form-styles.
+### imports 
+
+Первый блока сторонние библиотеки\фреймворки
+Например 
+import React from 'react';
+import { useFrom } from 'react-hook-form';
+
+Второй блок наши компоненты
+import { Header } from './components/Header';
+import { Footer } from './components/Footer';
+
+Третий блок стили(но стили всегда ниже всех), константы и любой другой импорт
+import { BASE_URL } from './constants.ts';
+import styles from './App.module.scss';
+
 
