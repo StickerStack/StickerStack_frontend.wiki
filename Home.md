@@ -6,7 +6,7 @@
 
 Прототипы и макеты от дизайнера - https://www.figma.com/file/Z1qiU1QZYnQjvKMplUsRkj/PoC?node-id=0%3A1
 
-API-документация - http://api.stickerstack.ru/api/docs
+API-документация - https://api.stickerstack.ru/docs
 
 ## Файловая структура
 
